@@ -1,4 +1,4 @@
-# Welcome to the QuickKanbanAndScrum wiki!
+# Welcome to the QuickKanbanAndScrum wiki
 
 This is an electronic Kanban Board and Scrum Board
 The project is developed as a Groovy/Grails Project developed by Nico Michael.
