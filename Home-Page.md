@@ -22,8 +22,8 @@ This application has a built-in database , significantly simplifying the install
 ##2. Web-Servers supported
 This project is delivered as a Compiled Java(Grails) Web Application delivered as a WAR file
 This WAR file can be deployed on :
-1. Apache Tomcat
-2. Glassfish / Payara
+* Apache Tomcat
+* Glassfish / Payara
   
 ## 3. Commercial Users:
 CellC , NCC Solutiuons.
