@@ -16,6 +16,9 @@ The High level Kanban/Scrum Board is a view Across all Projects(User Stories)
 The Low level Kanban/Scrum Board is a view of all Sub-tasks for a Project(User Story)   
 It will display the default User story which can be changed to view other User Story Sub-tasks
 
+### 1.4 Built-in database
+This application has a built-in database , significantly simplifying the installation process
+
 ##2. Web-Servers supported
 This project is delivered as a Compiled Java(Grails) Web Application delivered as a WAR file
 This WAR file can be deployed on :
